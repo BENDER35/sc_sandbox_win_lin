@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+c5e2ca0f637ff51c42e1036f19bf74df32db529db30acec410d8278cba486da4  sc_sandbox_win_lin_v1.0.0.zip
+6b0c6876ff64ab41360c0a0428473c7c852082b2f740f473da87f3b1590df82c  install_sandbox.ps1
